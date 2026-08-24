@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SAMWISE & JOHN.K | Games & Movies</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#080b12;
+    color:white;
+}
+
+header{
+    background:linear-gradient(135deg,#101827,#18253b);
+    padding:18px 7%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 3px 15px #000;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+    color:#00ff88;
+}
+
+.logo span{
+    color:white;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:18px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#00ff88;
+}
+
+.hero{
+    min-height:480px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:50px 20px;
+    background:
+    linear-gradient(#0008,#0008),
+    radial-gradient(circle at center,#173d35,#080b12 70%);
+}
+
+.hero h1{
+    font-size:48px;
+    margin-bottom:15px;
+}
+
+.hero h1 span{
+    color:#00ff88;
+}
+
+.hero p{
+    color:#bbb;
+    font-size:18px;
+    margin-bottom:25px;
+}
+
+.btn{
+    display:inline-block;
+    padding:13px 25px;
+    background:#00ff88;
+    color:#06100b;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:bold;
+    margin:5px;
+}
+
+.btn:hover{
+    background:#00cc6d;
+    transform:scale(1.04);
+}
+
+section{
+    padding:50px 7%;
+}
+
+.title{
+    text-align:center;
+    font-size:30px;
+    margin-bottom:30px;
+}
+
+.title span{
+    color:#00ff88;
+}
+
+.search{
+    max-width:600px;
+    margin:0 auto 35px;
+    display:flex;
+}
+
+.search input{
+    width:100%;
+    padding:15px;
+    border:none;
+    outline:none;
+    border-radius:8px 0 0 8px;
+    background:#151b28;
+    color:white;
+    font-size:16px;
+}
+
+.search button{
+    border:none;
+    padding:0 20px;
+    background:#00ff88;
+    font-weight:bold;
+    border-radius:0 8px 8px 0;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:22px;
+}
+
+.card{
+    background:#111722;
+    border-radius:12px;
+    overflow:hidden;
+    border:1px solid #222b3a;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-7px);
+    border-color:#00ff88;
+    box-shadow:0 5px 25px #00ff8833;
+}
+
+.poster{
+    height:250px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:linear-gradient(135deg,#182235,#263c52);
+    font-size:55px;
+}
+
+.card-content{
+    padding:18px;
+}
+
+.card h3{
+    margin-bottom:8px;
+}
+
+.card p{
+    color:#aaa;
+    font-size:14px;
+    margin-bottom:15px;
+}
+
+.card button{
+    width:100%;
+    padding:11px;
+    border:none;
+    background:#00ff88;
+    font-weight:bold;
+    border-radius:7px;
+    cursor:pointer;
+}
+
+.categories{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.categories button{
+    padding:10px 18px;
+    margin:5px;
+    border:1px solid #00ff88;
+    background:transparent;
+    color:white;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+.categories button:hover{
+    background:#00ff88;
+    color:#000;
+}
+
+.about{
+    text-align:center;
+    background:#0d121c;
+}
+
+.about p{
+    max-width:700px;
+    margin:auto;
+    color:#aaa;
+    line-height:1.7;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact-box{
+    max-width:600px;
+    margin:auto;
+    background:#111722;
+    padding:30px;
+    border-radius:12px;
+}
+
+.contact-box p{
+    margin:15px;
+    color:#ccc;
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:#05070b;
+    color:#777;
+}
+
+footer span{
+    color:#00ff88;
+}
+
+@media(max-width:700px){
+    header{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav a{
+        margin:0 6px;
+        font-size:13px;
+    }
+
+    .hero h1{
+        font-size:35px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        SAMWISE <span>&</span> JOHN.K
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#games">Games</a>
+        <a href="#movies">Movies</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div>
+        <h1>SAMWISE & JOHN.K <span>GAMES</span> & MOVIES</h1>
+        <p>Your entertainment zone for games, movies and fun.</p>
+
+        <a href="#games" class="btn">Explore Games</a>
+        <a href="#movies" class="btn">Explore Movies</a>
+    </div>
+</section>
+
+<section id="games">
+
+    <h2 class="title">🎮 <span>Games</span></h2>
+
+    <div class="categories">
+        <button onclick="filterGames('all')">All</button>
+        <button onclick="filterGames('action')">Action</button>
+        <button onclick="filterGames('sport')">Sports</button>
+        <button onclick="filterGames('racing')">Racing</button>
+    </div>
+
+    <div class="grid">
+
+        <div class="card game action">
+            <div class="poster">🎮</div>
+            <div class="card-content">
+                <h3>Shadow Battle</h3>
+                <p>Action adventure game.</p>
+                <button onclick="playGame('Shadow Battle')">PLAY</button>
+            </div>
+        </div>
+
+        <div class="card game racing">
+            <div class="poster">🏎️</div>
+            <div class="card-content">
+                <h3>Speed Racer</h3>
+                <p>Fast racing experience.</p>
+                <button onclick="playGame('Speed Racer')">PLAY</button>
+            </div>
+        </div>
+
+        <div class="card game sport">
+            <div class="poster">⚽</div>
+            <div class="card-content">
+                <h3>Football Stars</h3>
+                <p>Build your dream football team.</p>
+                <button onclick="playGame('Football Stars')">PLAY</button>
+            </div>
+        </div>
+
+        <div class="card game action">
+            <div class="poster">🔥</div>
+            <div class="card-content">
+                <h3>Fire Warriors</h3>
+                <p>Adventure and action.</p>
+                <button onclick="playGame('Fire Warriors')">PLAY</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="movies">
+
+    <h2 class="title">🎬 <span>Movies</span></h2>
+
+    <div class="search">
+        <input type="text" id="movieSearch" placeholder="Search movies...">
+        <button onclick="searchMovies()">SEARCH</button>
+    </div>
+
+    <div class="grid" id="movieGrid">
+
+        <div class="card movie">
+            <div class="poster">🎬</div>
+            <div class="card-content">
+                <h3>Action Night</h3>
+                <p>Action • Adventure</p>
+                <button onclick="watchMovie('Action Night')">WATCH</button>
+            </div>
+        </div>
+
+        <div class="card movie">
+            <div class="poster">🚀</div>
+            <div class="card-content">
+                <h3>Future World</h3>
+                <p>Science Fiction</p>
+                <button onclick="watchMovie('Future World')">WATCH</button>
+            </div>
+        </div>
+
+        <div class="card movie">
+            <div class="poster">🦸</div>
+            <div class="card-content">
+                <h3>Super Heroes</h3>
+                <p>Action • Fantasy</p>
+                <button onclick="watchMovie('Super Heroes')">WATCH</button>
+            </div>
+        </div>
+
+        <div class="card movie">
+            <div class="poster">🌌</div>
+            <div class="card-content">
+                <h3>Galaxy Mission</h3>
+                <p>Adventure • Sci-Fi</p>
+                <button onclick="watchMovie('Galaxy Mission')">WATCH</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2 class="title">About <span>Us</span></h2>
+
+    <p>
+        Welcome to SAMWISE & JOHN.K Games and Movies.
+        This is our entertainment website where you can discover
+        games and movies in one place.
+    </p>
+</section>
+
+<section class="contact" id="contact">
+
+    <h2 class="title">Contact <span>Us</span></h2>
+
+    <div class="contact-box">
+        <p>📧 Email: Samzan545@gmail.com</p>
+        <p>📱 Phone: 0747271046</p>
+        <p>🎮 SAMWISE & JOHN.K</p>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 <span>SAMWISE & JOHN.K</span> Games & Movies
+</footer>
+
+<script>
+
+function playGame(name){
+    alert(name + " is selected! Add your real game link here.");
+}
+
+function watchMovie(name){
+    alert(name + " is selected! Add your legal movie/streaming link here.");
+}
+
+function filterGames(category){
+
+    let games=document.querySelectorAll(".game");
+
+    games.forEach(game=>{
+        if(category==="all"){
+            game.style.display="block";
+        }
+        else if(game.classList.contains(category)){
+            game.style.display="block";
+        }
+        else{
+            game.style.display="none";
+        }
+    });
+}
+
+function searchMovies(){
+
+    let input=document.getElementById("movieSearch")
+    .value.toLowerCase();
+
+    let movies=document.querySelectorAll(".movie");
+
+    movies.forEach(movie=>{
+
+        let title=movie.querySelector("h3")
+        .innerText.toLowerCase();
+
+        if(title.includes(input)){
+            movie.style.display="block";
+        }
+        else{
+            movie.style.display="none";
+        }
+
+    });
+}
+
+</script>
+
+</body>
+</html>
